@@ -1,0 +1,4 @@
+var a = 5
+if a < 10 then var a = 10
+var b = 100
+for i = a to b then var x = i
